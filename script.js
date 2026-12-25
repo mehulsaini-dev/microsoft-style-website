@@ -4,7 +4,7 @@ const hero = document.querySelector(".hero");
 const images = [
     "images/hero.jpg",
     "images/windows11.jpg",
-    "images/windows-11copy.jpg",
+    "images/msedge.jpg",
     "images/surface.jpg",
 ];
 
